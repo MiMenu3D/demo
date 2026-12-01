@@ -1,161 +1,131 @@
-// Versión: 9th_Design v5.51 - Centralized Content & Menu Data with Better Smoke Control
+// Versión: 9th_Design v5.52 (New order and descriptions - Centralized Content & Menu Data with Better Smoke Control
 window.MENU_CONFIG = {
   // Configuración general del establecimiento
   restaurante: "9th_Design",
   moneda: "€",
-  totalPlatos: 15,
+  totalPlatos: 12,
 
   // Listado maestro de platos gastronómicos y modelos 3D asociados
   platos: [
     {
       id: "01",
-      nombre: "Ensalada César",
+      nombre: "Presa ibérica con setas",
       precio: "18",
       archivoGLB: "Plato_01.glb",
       humo: true, // Plato frío: sin humo
-      humoAncho: 20, // ancho en cm (si se omite, usa 20)
-      humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Delicada selección de lechugas tiernas combinadas con pechuga asada a baja temperatura, lascas de Parmigiano Reggiano curado 24 meses, crujientes dados de pan artesanal y un aliño tradicional emulsionado suavemente con toques de anchoa del Cantábrico y limón fresco. Un clásico atemporal elaborado con técnicas de alta cocina para garantizar una textura envolvente en cada bocado."
+      humoAncho: 16, // ancho en cm (si se omite, usa 20)
+      humoAlto: 12,  // alto en cm  (si se omite, usa 14)
+      descripcion: "Corte glaseado a baja temperatura sobre base de trompetas de la muerte y jugo reducido, con lascas de Idiazábal y láminas de rábano encurtido."
     },
     {
       id: "02",
-      nombre: "Pizza Diávola",
+      nombre: "Ensalada caprese",
       precio: "18",
       archivoGLB: "Plato_02.glb",
-      humo: true, // Plato caliente: con humo
+      humo: false, // Plato caliente: con humo
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Masa madre de fermentación lenta horneada a la piedra, base de tomate San Marzano DOP, mozzarella fior di latte fundente y una cuidada selección de salame piccante calabrés, terminado con finas láminas de guindilla fresca y un hilo de aceite aromatizado con orégano silvestre."
+      descripcion: "Láminas de tomate maduro, aguacate y mozzarella fresca napolitana aderezadas con aceite de oliva virgen extra y jamón ibérico de bellota."
     },
     {
       id: "03",
-      nombre: "Cheeseburger",
+      nombre: "Tataki de atún rojo",
       precio: "18",
       archivoGLB: "Plato_03.glb",
-      humo: true, // Plato caliente: con humo
+      humo: false, // Plato caliente: con humo
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Carne 100% de vaca madurada picada al momento, fundida con doble loncha de queso cheddar inglés curado, cebolla caramelizada lentamente, pepinillos encurtidos artesanos y salsa especial de la casa en pan brioche artesanal ligeramente tostado con mantequilla."
+      descripcion: "Lomo de atún rojo del Estrecho ligeramente sellado a la plancha con salsa de ajo y trufa, emulsión de wasabi y reducción de soja."
     },
     {
       id: "04",
-      nombre: "Burrata italiana",
+      nombre: "Quiche rústica con tartar",
       precio: "18",
       archivoGLB: "Plato_04.glb",
       humo: true,
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Corazón cremoso de burrata de Puglia acompañada de tomates cherry confitados en aceite virgen extra, pesto verde genovés elaborado al mortero, piñones tostados crujientes y una reducción aterciopelada de vinagre balsámico tradicional de Módena."
+      descripcion: "Porción de quiche casera acompañada de tartar de campo con aros de cebolla morada y perlas de mozzarella, tostadas de pan de centeno, verduritas y aceite de hierbas."
     },
     {
       id: "05",
-      nombre: "Pizza de la casa",
+      nombre: "Ebi roll de salmón",
       precio: "18",
       archivoGLB: "Plato_05.glb",
       humo: true,
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Nuestra receta insignia con crema de trufa negra, setas silvestres salteadas al vino blanco, queso scamorza ahumado y prosciutto di Parma añadido al final del horneado para preservar todos sus matices aromáticos y textura sedosa."
+      descripcion: "Rollo de langostino en tempura recubierto de salmón flambeado con salsa dulce de soja y un toque de mayonesa japonesa."
     },
     {
       id: "06",
-      nombre: "Ensalada Caprese",
+      nombre: "Confit de pato con verduras",
       precio: "18",
       archivoGLB: "Plato_06.glb",
       humo: true, // Plato frío: sin humo
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Láminas intercaladas de tomate corazón de buey de huerta y mozzarella de búfala campana, aderezadas con hojas frescas de albahaca morada, escamas de sal marina ahumada y aceite monovarietal de aceituna arbequina de primera extracción."
+      descripcion: "Muslos de pato confitados sobre un fondo reducido de frutos rojos y Oporto, con verduras de temporada asadas y un toque de romero."
     },
     {
       id: "07",
-      nombre: "Pizza especial",
+      nombre: "Ostra ponzu al horno",
       precio: "18",
       archivoGLB: "Plato_07.glb",
       humo: true,
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Combinación gourmet de higos frescos de temporada, queso gorgonzola dulce, nueces pacanas tostadas y un ligero glaseado de miel de flores silvestres sobre una base blanca y crujiente de fermentación de 48 horas."
+      descripcion: "Ostra grande gratinada al horno con cebolleta fresca y salsa al estilo ponzu: vinagreta japonesa tradicional de yuzu, soja, algas kombu y vinagre de arroz."
     },
     {
       id: "08",
-      nombre: "Ensalada César",
+      nombre: "Crema de bogavante",
       precio: "18",
       archivoGLB: "Plato_08.glb",
       humo: true, // Plato frío: sin humo
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Delicada selección de lechugas tiernas combinadas con pechuga asada a baja temperatura, lascas de Parmigiano Reggiano curado 24 meses, crujientes dados de pan artesanal y un aliño tradicional emulsionado suavemente con toques de anchoa del Cantábrico y limón fresco."
+      descripcion: "Crema fina tradicional de bogavante con reducción de marisco y un toque de brandy, con croutons crujientes, crema agria, cebollino y hierbas aromáticas."
     },
     {
       id: "09",
-      nombre: "Pizza Diávola",
+      nombre: "Sushi rolls de autor",
       precio: "18",
       archivoGLB: "Plato_09.glb",
       humo: true,
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Masa madre de fermentación lenta horneada a la piedra, base de tomate San Marzano DOP, mozzarella fior di latte fundente y una cuidada selección de salame piccante calabrés, terminado con finas láminas de guindilla fresca y un hilo de aceite aromatizado con orégano silvestre."
+      descripcion: "Selección de sushi de aguacate y queso payoyo con cobertura de atún de almadraba y salmón flambeados, aderezados con reducción de salsa de soja y hebras de parmesano."
     },
     {
       id: "10",
-      nombre: "Cheeseburger",
+      nombre: "Vermicelli con vieira",
       precio: "18",
       archivoGLB: "Plato_10.glb",
       humo: true,
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Carne 100% de vaca madurada picada al momento, fundida con doble loncha de queso cheddar inglés curado, cebolla caramelizada lentamente, pepinillos encurtidos artesanos y salsa especial de la casa en pan brioche artesanal ligeramente tostado con mantequilla."
+      descripcion: "Pasta vermicelli con un medallón de vieira y crema de nata, terminada con salsa de coral de vieira y reducción de tomate deshidratado."
     },
     {
       id: "11",
-      nombre: "Burrata italiana",
+      nombre: "Pollo asado de corral",
       precio: "18",
       archivoGLB: "Plato_11.glb",
       humo: true,
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Corazón cremoso de burrata de Puglia acompañada de tomates cherry confitados en aceite virgen extra, pesto verde genovés elaborado al mortero, piñones tostados crujientes y una reducción aterciopelada de vinagre balsámico tradicional de Módena."
+      descripcion: "Medio pollo asado a baja temperatura con piel crujiente y servido sobre crema de almendras, caldo de ave y un toque de vino blanco."
     },
     {
       id: "12",
-      nombre: "Pizza de la casa",
+      nombre: "Tartar de langostinos",
       precio: "18",
       archivoGLB: "Plato_12.glb",
       humo: true,
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Nuestra receta insignia con crema de trufa negra, setas silvestres salteadas al vino blanco, queso scamorza ahumado y prosciutto di Parma añadido al final del horneado para preservar todos sus matices aromáticos y textura sedosa."
-    },
-    {
-      id: "13",
-      nombre: "Ensalada Caprese",
-      precio: "18",
-      archivoGLB: "Plato_13.glb",
-      humo: true, // Plato frío: sin humo
-      humoAncho: 20, // ancho en cm (si se omite, usa 20)
-      humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Láminas intercaladas de tomate corazón de buey de huerta y mozzarella de búfala campana, aderezadas con hojas frescas de albahaca morada, escamas de sal marina ahumada y aceite monovarietal de aceituna arbequina de primera extracción."
-    },
-    {
-      id: "14",
-      nombre: "Pizza especial",
-      precio: "18",
-      archivoGLB: "Plato_14.glb",
-      humo: true,
-      humoAncho: 20, // ancho en cm (si se omite, usa 20)
-      humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Combinación gourmet de higos frescos de temporada, queso gorgonzola dulce, nueces pacanas tostadas y un ligero glaseado de miel de flores silvestres sobre una base blanca y crujiente de fermentación de 48 horas."
-    },
-    {
-      id: "15",
-      nombre: "Pizza de la casa",
-      precio: "18",
-      archivoGLB: "Plato_15.glb",
-      humo: true,
-      humoAncho: 20, // ancho en cm (si se omite, usa 20)
-      humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      descripcion: "Nuestra receta insignia con crema de trufa negra, setas silvestres salteadas al vino blanco, queso scamorza ahumado y prosciutto di Parma añadido al final del horneado para preservar todos sus matices aromáticos y textura sedosa."
+      descripcion: "Tartar de langostinos de Sanlúcar marinados sobre una base de finas rodajas de pepino fresco, coronado con caviar Osetra y un sutil aderezo de cebollino y lima."
     }
   ]
 };
