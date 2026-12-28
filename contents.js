@@ -1,4 +1,4 @@
-// Versión: 9th_Design v6.09 (Shadow control)
+// Versión: 9th_Design v6.14 (Shadow control)
 window.MENU_CONFIG = {
   // Configuración general del establecimiento
   restaurante: "9th_Design",
@@ -141,15 +141,15 @@ window.MENU_CONFIG = {
     },
     {
       id: "12",
-      nombre: "Tartar de langostinos",
+      nombre: "Cheesecake de Lotus",
       precio: "18",
       archivoGLB: "Plato_12.glb",
       humo: false,
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
-      sombraOpacidad: 1.0,
-      sombraCalado: 1.0,
-      descripcion: "Tartar de langostinos de Sanlúcar marinados sobre una base de finas rodajas de pepino fresco, coronado con caviar Osetra y un sutil aderezo de cebollino y lima."
+      sombraOpacidad: 0.8,
+      sombraCalado: 2.0,
+      descripcion: "Lingote de tarta de queso sobre base crujiente de galleta caramelizada, con glaseado de Lotus Biscoff, crocanti de fruto seco tostado y un toque de canela."
     }
   ]
 };
