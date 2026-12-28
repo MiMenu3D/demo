@@ -3,7 +3,7 @@ window.MENU_CONFIG = {
   // Configuración general del establecimiento
   restaurante: "9th_Design",
   moneda: "€",
-  totalPlatos: 06,
+  totalPlatos: 12,
 
   // Listado maestro de platos gastronómicos y modelos 3D asociados
   platos: [
